@@ -353,4 +353,12 @@ run             50000
 >Reference: Original KG model: K. Kremer and G. S. Grest, J. Chem. Phys. 92, 5057 (1990). See also the LAMMPS documentation for `bond_style fene` and `special_bonds`.
 
 !!! info "Access the input files"
-    You can access the input scripts and data files used in these tutorials (and full exercise solutions) from the dedicated [GitHub repository](https://github.com/lammpstutorials/lammpstutorials-inputs/).
+    The input scripts and data files for the two companion tutorials ([Lennard-Jones fluid](lennardjones-md.md) and [Polymer in water](polymer-in-water-md.md)), together with full exercise solutions, are in the [lammpstutorials-inputs](https://github.com/lammpstutorials/lammpstutorials-inputs/) repository. The scripts for the present Kremer–Grest tutorial are given in full on this page.
+
+---
+
+## Credits
+
+The content of this page is original Wu group material. Its structure and presentation follow the *LAMMPS tutorials* by Simon Gravelle, Cecilia M. S. Alvares, Jacob R. Gissinger, and Axel Kohlmeyer (<https://lammpstutorials.github.io/>, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), which the companion pages in this series are adapted from:
+
+> S. Gravelle, C. M. S. Alvares, J. R. Gissinger, and A. Kohlmeyer, *A Set of Tutorials for the LAMMPS Simulation Package [Article v1.0]*, Living Journal of Computational Molecular Science **6**(1), 3037 (2025). [doi:10.33011/livecoms.6.1.3037](https://doi.org/10.33011/livecoms.6.1.3037)

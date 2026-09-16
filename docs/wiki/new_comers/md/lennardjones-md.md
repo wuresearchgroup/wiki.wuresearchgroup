@@ -5,8 +5,14 @@
 !!! note "Compatibility"
     This tutorial is compatible with the 22Jul2025 LAMMPS version.
 
-!!! info "Cite"
-    If you find these tutorials useful, you can cite “A Set of Tutorials for the LAMMPS Simulation Package” by Simon Gravelle, Jacob R. Gissinger, and Axel Kohlmeyer (2025). See the full paper on [arXiv](https://doi.org/10.48550/arXiv.2503.14020).
+!!! quote "Source and attribution"
+    The text, input scripts, and figures on this page are adapted (largely verbatim) from **[Tutorial 1: Lennard-Jones fluid](https://lammpstutorials.github.io/sphinx/build/html/tutorial1/lennard-jones-fluid.html)** of the *LAMMPS tutorials* by Simon Gravelle, Cecilia M. S. Alvares, Jacob R. Gissinger, and Axel Kohlmeyer, reused here under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. Local edits and annotations are by the Wu group.
+
+    If you use this material, please cite the original work:
+
+    > S. Gravelle, C. M. S. Alvares, J. R. Gissinger, and A. Kohlmeyer, *A Set of Tutorials for the LAMMPS Simulation Package [Article v1.0]*, Living Journal of Computational Molecular Science **6**(1), 3037 (2025). [doi:10.33011/livecoms.6.1.3037](https://doi.org/10.33011/livecoms.6.1.3037) (preprint: [arXiv:2503.14020](https://doi.org/10.48550/arXiv.2503.14020))
+
+    Sources: website [lammpstutorials.github.io](https://lammpstutorials.github.io/) · site repository [lammpstutorials/lammpstutorials.github.io](https://github.com/lammpstutorials/lammpstutorials.github.io) · input files [lammpstutorials/lammpstutorials-inputs](https://github.com/lammpstutorials/lammpstutorials-inputs)
 
 ## Introduction
 
@@ -495,4 +501,10 @@ See also: [video](https://youtu.be/R_oHonOQi68) for the dumbbell system, and [vi
     A bond section also needs to be added. See the LAMMPS documentation for `molecule` templates: <https://docs.lammps.org/molecule.html>.
 
 
->Reference: [lammpstutorials](https://lammpstutorials.github.io/sphinx/build/html/tutorial1/lennard-jones-fluid.html)
+---
+
+## Credits
+
+This page is adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) from [Tutorial 1: Lennard-Jones fluid](https://lammpstutorials.github.io/sphinx/build/html/tutorial1/lennard-jones-fluid.html) of the *LAMMPS tutorials* (<https://lammpstutorials.github.io/>), © Simon Gravelle, Cecilia M. S. Alvares, Jacob R. Gissinger, and Axel Kohlmeyer. Figures under `images/lammps/tutorial1/` are reproduced from the same source.
+
+> S. Gravelle, C. M. S. Alvares, J. R. Gissinger, and A. Kohlmeyer, *A Set of Tutorials for the LAMMPS Simulation Package [Article v1.0]*, Living Journal of Computational Molecular Science **6**(1), 3037 (2025). [doi:10.33011/livecoms.6.1.3037](https://doi.org/10.33011/livecoms.6.1.3037)

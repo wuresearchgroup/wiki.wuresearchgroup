@@ -1,0 +1,33 @@
+Attribution for the assets under docs/images/lammps/
+====================================================
+
+tutorial1/  and  tutorial3/
+---------------------------
+The figures, VMD/Python notebooks, and LAMMPS input/data files in these two
+directories are copied from the LAMMPS tutorials by Simon Gravelle,
+Cecilia M. S. Alvares, Jacob R. Gissinger, and Axel Kohlmeyer:
+
+  Website : https://lammpstutorials.github.io/
+  Site repo: https://github.com/lammpstutorials/lammpstutorials.github.io
+  Inputs   : https://github.com/lammpstutorials/lammpstutorials-inputs
+
+They are reused under the Creative Commons Attribution 4.0 International
+license (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+
+  tutorial1/ -> "Lennard-Jones fluid"
+                https://lammpstutorials.github.io/sphinx/build/html/tutorial1/lennard-jones-fluid.html
+  tutorial3/ -> "Polymer in water"
+                https://lammpstutorials.github.io/sphinx/build/html/tutorial3/polymer-in-water.html
+
+Please cite:
+
+  S. Gravelle, C. M. S. Alvares, J. R. Gissinger, and A. Kohlmeyer,
+  "A Set of Tutorials for the LAMMPS Simulation Package [Article v1.0]",
+  Living Journal of Computational Molecular Science 6(1), 3037 (2025).
+  https://doi.org/10.33011/livecoms.6.1.3037
+  Preprint: https://doi.org/10.48550/arXiv.2503.14020
+
+tutorial2/
+----------
+Original Wu group figures for the Kremer-Grest bead-spring polymer tutorial
+(docs/wiki/new_comers/md/polymer-md.md). Not derived from the source above.

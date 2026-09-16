@@ -5,8 +5,14 @@ _Solvating and stretching a small polymer molecule_
 !!! info "Recommended prerequisite"
     If you are completely new to LAMMPS, consider starting with the Lennard-Jones tutorial first: `wiki/new_comers/md/lennardjones-md.md`.
 
-!!! note "Cite"
-    If you find these tutorials useful, you can cite “A Set of Tutorials for the LAMMPS Simulation Package” by Simon Gravelle, Jacob R. Gissinger, and Axel Kohlmeyer (2025). Preprint: [arXiv](https://doi.org/10.48550/arXiv.2503.14020).
+!!! quote "Source and attribution"
+    The text, input scripts, and figures on this page are adapted (largely verbatim) from **[Tutorial 3: Polymer in water](https://lammpstutorials.github.io/sphinx/build/html/tutorial3/polymer-in-water.html)** of the *LAMMPS tutorials* by Simon Gravelle, Cecilia M. S. Alvares, Jacob R. Gissinger, and Axel Kohlmeyer, reused here under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. Local edits and annotations are by the Wu group.
+
+    If you use this material, please cite the original work:
+
+    > S. Gravelle, C. M. S. Alvares, J. R. Gissinger, and A. Kohlmeyer, *A Set of Tutorials for the LAMMPS Simulation Package [Article v1.0]*, Living Journal of Computational Molecular Science **6**(1), 3037 (2025). [doi:10.33011/livecoms.6.1.3037](https://doi.org/10.33011/livecoms.6.1.3037) (preprint: [arXiv:2503.14020](https://doi.org/10.48550/arXiv.2503.14020))
+
+    Sources: website [lammpstutorials.github.io](https://lammpstutorials.github.io/) · site repository [lammpstutorials/lammpstutorials.github.io](https://github.com/lammpstutorials/lammpstutorials.github.io) · input files [lammpstutorials/lammpstutorials-inputs](https://github.com/lammpstutorials/lammpstutorials-inputs)
 
 !!! note "Version"
     This tutorial is compatible with the 22Jul2025 LAMMPS version.
@@ -22,7 +28,7 @@ The goal of this tutorial is to use LAMMPS to solvate a small hydrophilic polyme
 
 Once the water reservoir is properly equilibrated at the desired temperature and pressure, the polymer molecule is added and a constant stretching force is applied to both ends of the polymer. The evolution of the polymer length is measured as a function of time. The GROMOS 54A7 force field is used for the PEG, the SPC/Fw model is used for the water, and the long-range Coulomb interactions are solved using the PPPM solver.
 
-This tutorial was inspired by a publication by Liese and coworkers, in which molecular dynamics simulations are compared with force spectroscopy experiments.
+This tutorial was inspired by a publication by Liese and coworkers, in which molecular dynamics simulations are compared with force spectroscopy experiments [3].
 
 !!! note
     When mixing different force fields, as is done here with GROMOS and SPC/Fw, users should exercise caution. The choices made in these tutorials prioritize progressive learning of LAMMPS functionality over strict physical accuracy. While GROMOS is commonly used with water models from the SPC family, the inter-compatibility of force fields is not generally guaranteed.
@@ -426,3 +432,13 @@ _Figure: Probability distribution for the dihedral angle \(\phi\), for a stretch
 
 > **References**
 > 1. Wu, Y., Tepper, H. L., & Voth, G. A. (2006). Flexible simple point-charge water model with improved liquid-state properties. *The Journal of Chemical Physics*, 124(2), 024503. https://doi.org/10.1063/1.2136877
+> 2. Schmid, N., Eichenberger, A. P., Choutko, A., Riniker, S., Winger, M., Mark, A. E., & van Gunsteren, W. F. (2011). Definition and testing of the GROMOS force-field versions 54A7 and 54B7. *European Biophysics Journal*, 40(7), 843–856. https://doi.org/10.1007/s00249-011-0700-9
+> 3. Liese, S., Gensler, M., Krysiak, S., Schwarzl, R., Achazi, A., Paulus, B., Hugel, T., Rabe, J. P., & Netz, R. R. (2017). Hydration effects turn a highly stretched polymer from an entropic into an energetic spring. *ACS Nano*, 11(1), 702–712. https://doi.org/10.1021/acsnano.6b07071
+
+---
+
+## Credits
+
+This page is adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) from [Tutorial 3: Polymer in water](https://lammpstutorials.github.io/sphinx/build/html/tutorial3/polymer-in-water.html) of the *LAMMPS tutorials* (<https://lammpstutorials.github.io/>), © Simon Gravelle, Cecilia M. S. Alvares, Jacob R. Gissinger, and Axel Kohlmeyer. The figures under `images/lammps/tutorial3/` and the molecule/parameter files linked above (`water.mol`, `peg.mol`, `parameters.inc`) come from the companion repository [lammpstutorials/lammpstutorials-inputs](https://github.com/lammpstutorials/lammpstutorials-inputs) (also CC BY 4.0).
+
+> S. Gravelle, C. M. S. Alvares, J. R. Gissinger, and A. Kohlmeyer, *A Set of Tutorials for the LAMMPS Simulation Package [Article v1.0]*, Living Journal of Computational Molecular Science **6**(1), 3037 (2025). [doi:10.33011/livecoms.6.1.3037](https://doi.org/10.33011/livecoms.6.1.3037)
